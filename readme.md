@@ -96,7 +96,7 @@ Customer-Churn-Prediction/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Bhavith-0/customer-churn-prediction.git
 cd Customer-Churn-Prediction
 ```
 
